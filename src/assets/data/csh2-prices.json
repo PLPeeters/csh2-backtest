@@ -1,6 +1,6 @@
 {
   "source": "Google Finance historical data, with daily Yahoo Finance updates",
-  "cachedAt": "2026-12-02T17:58:34.935Z",
+  "cachedAt": "2026-12-03T21:56:48.118Z",
   "prices": {
     "2015-03-13": {
       "open": 100,
@@ -18437,6 +18437,10 @@
     "2026-12-02": {
       "open": 110.66000366210938,
       "close": 110.68000030517578
+    },
+    "2026-12-03": {
+      "open": 110.68000030517578,
+      "close": 110.69999694824219
     }
   }
 }
