@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "valuationDate": "2026-12-10",
+  "valuationDate": "2026-12-11",
   "sourceData": {
-    "prices": "78d9dbcf588900db",
+    "prices": "eccf67cca5431cf4",
     "rates": "877e1197d0298e1d"
   },
   "configuration": {
@@ -11,10 +11,10 @@
     "validationStartDate": "2024-01-01"
   },
   "model": {
-    "valuationDate": "2026-12-10",
+    "valuationDate": "2026-12-11",
     "trendStartDate": "2026-06-15",
-    "trendDays": 178,
-    "trendObservations": 128,
+    "trendDays": 179,
+    "trendObservations": 129,
     "trendExamples": [
       {
         "date": "2026-06-15",
@@ -29,12 +29,6 @@
         "gapPercent": -0.0053636
       },
       {
-        "date": "2026-12-08",
-        "csh2Index": 101.31771708,
-        "overnightBenchmarkIndex": 101.1322589,
-        "gapPercent": 0.18338182
-      },
-      {
         "date": "2026-12-09",
         "csh2Index": 101.29941156,
         "overnightBenchmarkIndex": 101.13913028,
@@ -45,16 +39,22 @@
         "csh2Index": 101.33601561,
         "overnightBenchmarkIndex": 101.1459965,
         "gapPercent": 0.18786617
+      },
+      {
+        "date": "2026-12-11",
+        "csh2Index": 101.33601561,
+        "overnightBenchmarkIndex": 101.15286319,
+        "gapPercent": 0.18106499
       }
     ],
     "trendExamplesOmitted": true,
     "rateDate": "2026-12-09",
     "overnightRatePercent": 2.444,
     "currentOvernightAnnualRatePercent": 2.50881443,
-    "csh2ExcessAnnualRatePercent": 0.40104914,
-    "csh2AnnualRatePercent": 2.91992515,
-    "csh2AnnualRateLowPercent": 2.81884411,
-    "csh2AnnualRateHighPercent": 3.02100619,
+    "csh2ExcessAnnualRatePercent": 0.40007914,
+    "csh2AnnualRatePercent": 2.91893082,
+    "csh2AnnualRateLowPercent": 2.81784978,
+    "csh2AnnualRateHighPercent": 3.02001186,
     "modelErrorAnnualRatePercent": 0.10108104,
     "errorEvaluationDays": 90,
     "errorValidationFrom": "2024-01-02",
