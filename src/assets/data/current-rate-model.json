@@ -3,7 +3,7 @@
   "valuationDate": "2026-12-14",
   "sourceData": {
     "prices": "4b5f4369896c19fb",
-    "rates": "e285671abdd0d648"
+    "rates": "d5e7463f08de7a25"
   },
   "configuration": {
     "lookbackDays": 180,
@@ -43,32 +43,32 @@
       {
         "date": "2026-12-14",
         "csh2Index": 101.372874,
-        "overnightBenchmarkIndex": 101.16260063,
-        "gapPercent": 0.20785683
+        "overnightBenchmarkIndex": 101.1625922,
+        "gapPercent": 0.20786518
       }
     ],
     "trendExamplesOmitted": true,
-    "rateDate": "2026-12-10",
-    "overnightRatePercent": 2.443,
-    "currentOvernightAnnualRatePercent": 2.50777518,
-    "csh2ExcessAnnualRatePercent": 0.40050168,
-    "csh2AnnualRatePercent": 2.91832055,
-    "csh2AnnualRateLowPercent": 2.81731824,
-    "csh2AnnualRateHighPercent": 3.01932286,
-    "modelErrorAnnualRatePercent": 0.10100231,
+    "rateDate": "2026-12-11",
+    "overnightRatePercent": 2.442,
+    "currentOvernightAnnualRatePercent": 2.50673594,
+    "csh2ExcessAnnualRatePercent": 0.40050247,
+    "csh2AnnualRatePercent": 2.91727795,
+    "csh2AnnualRateLowPercent": 2.81627574,
+    "csh2AnnualRateHighPercent": 3.01828016,
+    "modelErrorAnnualRatePercent": 0.10100221,
     "errorEvaluationDays": 90,
     "errorValidationFrom": "2024-01-02",
     "errorValidationTo": "2026-09-15",
     "errorValidationObservations": 690,
-    "referenceValidationMaeAnnualRatePercent": 0.15470571,
-    "recentMaeAnnualRatePercent": 0.06712884,
+    "referenceValidationMaeAnnualRatePercent": 0.15470561,
+    "recentMaeAnnualRatePercent": 0.06712858,
     "errorWindows": [
       {
         "fullHistory": false,
         "from": "2025-09-16",
         "to": "2026-09-15",
         "observations": 254,
-        "maeAnnualRatePercent": 0.06712884,
+        "maeAnnualRatePercent": 0.06712858,
         "rollingYears": 1
       },
       {
@@ -76,7 +76,7 @@
         "from": "2024-09-16",
         "to": "2026-09-15",
         "observations": 509,
-        "maeAnnualRatePercent": 0.08725826,
+        "maeAnnualRatePercent": 0.08725813,
         "rollingYears": 2
       },
       {
@@ -84,7 +84,7 @@
         "from": "2023-09-18",
         "to": "2026-09-15",
         "observations": 763,
-        "maeAnnualRatePercent": 0.09981058,
+        "maeAnnualRatePercent": 0.0998105,
         "rollingYears": 3
       },
       {
@@ -92,7 +92,7 @@
         "from": "2025-09-16",
         "to": "2026-09-15",
         "observations": 254,
-        "maeAnnualRatePercent": 0.06712884
+        "maeAnnualRatePercent": 0.06712858
       },
       {
         "fullHistory": false,
@@ -176,7 +176,7 @@
         "from": "2015-09-09",
         "to": "2026-09-15",
         "observations": 2813,
-        "maeAnnualRatePercent": 0.07681383
+        "maeAnnualRatePercent": 0.07681381
       }
     ]
   }
