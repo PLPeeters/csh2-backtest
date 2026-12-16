@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "valuationDate": "2026-12-15",
+  "valuationDate": "2026-12-16",
   "sourceData": {
-    "prices": "2d4c7690ad43bda0",
+    "prices": "f03485c051dd2c7c",
     "rates": "957f144e1cc15c54"
   },
   "configuration": {
@@ -11,102 +11,102 @@
     "validationStartDate": "2024-01-01"
   },
   "model": {
-    "valuationDate": "2026-12-15",
-    "trendStartDate": "2026-06-18",
+    "valuationDate": "2026-12-16",
+    "trendStartDate": "2026-06-19",
     "trendDays": 180,
     "trendObservations": 128,
     "trendExamples": [
       {
-        "date": "2026-06-18",
+        "date": "2026-06-19",
         "csh2Index": 100,
         "overnightBenchmarkIndex": 100,
         "gapPercent": 0
       },
       {
-        "date": "2026-06-19",
-        "csh2Index": 100.03660322,
-        "overnightBenchmarkIndex": 100.00605556,
-        "gapPercent": 0.03054582
-      },
-      {
-        "date": "2026-12-11",
-        "csh2Index": 101.35432113,
-        "overnightBenchmarkIndex": 101.13587984,
-        "gapPercent": 0.21598793
+        "date": "2026-06-22",
+        "csh2Index": 100,
+        "overnightBenchmarkIndex": 100.018175,
+        "gapPercent": -0.0181717
       },
       {
         "date": "2026-12-14",
-        "csh2Index": 101.35432113,
-        "overnightBenchmarkIndex": 101.15646099,
-        "gapPercent": 0.19559813
+        "csh2Index": 101.31723576,
+        "overnightBenchmarkIndex": 101.15033578,
+        "gapPercent": 0.16500191
       },
       {
         "date": "2026-12-15",
-        "csh2Index": 101.35432113,
-        "overnightBenchmarkIndex": 101.16332558,
-        "gapPercent": 0.1887992
+        "csh2Index": 101.31723576,
+        "overnightBenchmarkIndex": 101.15719995,
+        "gapPercent": 0.15820506
+      },
+      {
+        "date": "2026-12-16",
+        "csh2Index": 101.33552761,
+        "overnightBenchmarkIndex": 101.16406459,
+        "gapPercent": 0.16949004
       }
     ],
     "trendExamplesOmitted": true,
     "rateDate": "2026-12-14",
     "overnightRatePercent": 2.443,
     "currentOvernightAnnualRatePercent": 2.50777518,
-    "csh2ExcessAnnualRatePercent": 0.39572664,
-    "csh2AnnualRatePercent": 2.91342576,
-    "csh2AnnualRateLowPercent": 2.81236677,
-    "csh2AnnualRateHighPercent": 3.01448475,
-    "modelErrorAnnualRatePercent": 0.10105899,
+    "csh2ExcessAnnualRatePercent": 0.39296589,
+    "csh2AnnualRatePercent": 2.91059577,
+    "csh2AnnualRateLowPercent": 2.80967248,
+    "csh2AnnualRateHighPercent": 3.01151906,
+    "modelErrorAnnualRatePercent": 0.10092329,
     "errorEvaluationDays": 90,
     "errorValidationFrom": "2024-01-02",
-    "errorValidationTo": "2026-09-16",
-    "errorValidationObservations": 691,
-    "referenceValidationMaeAnnualRatePercent": 0.15488504,
-    "recentMaeAnnualRatePercent": 0.06745668,
+    "errorValidationTo": "2026-09-17",
+    "errorValidationObservations": 692,
+    "referenceValidationMaeAnnualRatePercent": 0.15479805,
+    "recentMaeAnnualRatePercent": 0.0672655,
     "errorWindows": [
       {
         "fullHistory": false,
-        "from": "2025-09-17",
-        "to": "2026-09-16",
+        "from": "2025-09-18",
+        "to": "2026-09-17",
         "observations": 254,
-        "maeAnnualRatePercent": 0.06745668,
+        "maeAnnualRatePercent": 0.0672655,
         "rollingYears": 1
       },
       {
         "fullHistory": false,
-        "from": "2024-09-17",
-        "to": "2026-09-16",
+        "from": "2024-09-18",
+        "to": "2026-09-17",
         "observations": 509,
-        "maeAnnualRatePercent": 0.08729653,
+        "maeAnnualRatePercent": 0.08698328,
         "rollingYears": 2
       },
       {
         "fullHistory": false,
         "from": "2023-09-18",
-        "to": "2026-09-16",
-        "observations": 764,
-        "maeAnnualRatePercent": 0.09986341,
+        "to": "2026-09-17",
+        "observations": 765,
+        "maeAnnualRatePercent": 0.09974223,
         "rollingYears": 3
       },
       {
         "fullHistory": false,
-        "from": "2025-09-17",
-        "to": "2026-09-16",
+        "from": "2025-09-18",
+        "to": "2026-09-17",
         "observations": 254,
-        "maeAnnualRatePercent": 0.06745668
+        "maeAnnualRatePercent": 0.0672655
       },
       {
         "fullHistory": false,
-        "from": "2024-09-17",
-        "to": "2025-09-16",
+        "from": "2024-09-18",
+        "to": "2025-09-17",
         "observations": 255,
-        "maeAnnualRatePercent": 0.10705857
+        "maeAnnualRatePercent": 0.10662373
       },
       {
         "fullHistory": false,
         "from": "2023-09-18",
-        "to": "2024-09-16",
-        "observations": 255,
-        "maeAnnualRatePercent": 0.12494789
+        "to": "2024-09-17",
+        "observations": 256,
+        "maeAnnualRatePercent": 0.1251106
       },
       {
         "fullHistory": false,
@@ -117,38 +117,38 @@
       },
       {
         "fullHistory": false,
-        "from": "2021-09-17",
+        "from": "2021-09-20",
         "to": "2022-09-16",
-        "observations": 259,
-        "maeAnnualRatePercent": 0.05752516
+        "observations": 258,
+        "maeAnnualRatePercent": 0.0575547
       },
       {
         "fullHistory": false,
-        "from": "2020-09-17",
-        "to": "2021-09-16",
+        "from": "2020-09-18",
+        "to": "2021-09-17",
         "observations": 257,
-        "maeAnnualRatePercent": 0.03265568
+        "maeAnnualRatePercent": 0.03270886
       },
       {
         "fullHistory": false,
-        "from": "2019-09-17",
-        "to": "2020-09-16",
+        "from": "2019-09-18",
+        "to": "2020-09-17",
         "observations": 255,
-        "maeAnnualRatePercent": 0.09121197
+        "maeAnnualRatePercent": 0.09110897
       },
       {
         "fullHistory": false,
-        "from": "2018-09-17",
-        "to": "2019-09-16",
+        "from": "2018-09-18",
+        "to": "2019-09-17",
         "observations": 254,
-        "maeAnnualRatePercent": 0.03842559
+        "maeAnnualRatePercent": 0.03828663
       },
       {
         "fullHistory": false,
         "from": "2017-09-18",
-        "to": "2018-09-14",
-        "observations": 253,
-        "maeAnnualRatePercent": 0.12781077
+        "to": "2018-09-17",
+        "observations": 254,
+        "maeAnnualRatePercent": 0.1276926
       },
       {
         "fullHistory": false,
@@ -159,24 +159,24 @@
       },
       {
         "fullHistory": false,
-        "from": "2015-09-17",
+        "from": "2015-09-18",
         "to": "2016-09-16",
-        "observations": 254,
-        "maeAnnualRatePercent": 0.05559549
+        "observations": 253,
+        "maeAnnualRatePercent": 0.05580672
       },
       {
         "fullHistory": false,
         "from": "2015-09-09",
-        "to": "2015-09-16",
-        "observations": 6,
-        "maeAnnualRatePercent": 0.00473836
+        "to": "2015-09-17",
+        "observations": 7,
+        "maeAnnualRatePercent": 0.00436911
       },
       {
         "fullHistory": true,
         "from": "2015-09-09",
-        "to": "2026-09-16",
-        "observations": 2814,
-        "maeAnnualRatePercent": 0.07683634
+        "to": "2026-09-17",
+        "observations": 2815,
+        "maeAnnualRatePercent": 0.07681159
       }
     ]
   }
