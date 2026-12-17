@@ -3,7 +3,7 @@
   "valuationDate": "2026-12-16",
   "sourceData": {
     "prices": "fffe2de51cfa7ccf",
-    "rates": "220bb27877816b18"
+    "rates": "4997fd4974692957"
   },
   "configuration": {
     "lookbackDays": 180,
@@ -48,7 +48,7 @@
       }
     ],
     "trendExamplesOmitted": true,
-    "rateDate": "2026-12-15",
+    "rateDate": "2026-12-16",
     "overnightRatePercent": 2.443,
     "currentOvernightAnnualRatePercent": 2.50777518,
     "csh2ExcessAnnualRatePercent": 0.39465723,
