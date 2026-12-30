@@ -3,7 +3,7 @@
   "valuationDate": "2026-12-29",
   "sourceData": {
     "prices": "1f42e1ad9e79497f",
-    "rates": "c27b1b1c0a8f78e8"
+    "rates": "f72a53d9075814f7"
   },
   "configuration": {
     "lookbackDays": 180,
@@ -48,13 +48,13 @@
       }
     ],
     "trendExamplesOmitted": true,
-    "rateDate": "2026-12-28",
-    "overnightRatePercent": 2.705,
-    "currentOvernightAnnualRatePercent": 2.78041817,
+    "rateDate": "2026-12-29",
+    "overnightRatePercent": 2.698,
+    "currentOvernightAnnualRatePercent": 2.77312442,
     "csh2ExcessAnnualRatePercent": 0.40269089,
-    "csh2AnnualRatePercent": 3.19430555,
-    "csh2AnnualRateLowPercent": 3.09338041,
-    "csh2AnnualRateHighPercent": 3.29523069,
+    "csh2AnnualRatePercent": 3.18698243,
+    "csh2AnnualRateLowPercent": 3.08605729,
+    "csh2AnnualRateHighPercent": 3.28790757,
     "modelErrorAnnualRatePercent": 0.10092514,
     "errorEvaluationDays": 90,
     "errorValidationFrom": "2024-01-02",
